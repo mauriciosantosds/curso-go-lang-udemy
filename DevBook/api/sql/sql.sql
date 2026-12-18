@@ -7,6 +7,6 @@ CREATE TABLE usuarios(
     nome varchar(50) not null,
     nick varchar(50) not null unique,
     email varchar(50) not null unique,
-    senha varchar(50) not null unique,
+    senha varchar(255) not null unique,
     criadoEm timestamp default current_timestamp()
 ) ENGINE=INNODB;
